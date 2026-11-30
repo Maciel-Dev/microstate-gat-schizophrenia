@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.venv/
+# data and results are not distributed with the code
+healthy/
+schizophrenia/
+database_novas/
+data_processed/
+runs/
